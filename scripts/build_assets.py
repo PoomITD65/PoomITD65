@@ -66,44 +66,32 @@ def thumb_globe():
 <circle class="ping" cx="{pts[0][0]:.0f}" cy="{pts[0][1]:.0f}" r="2.5" fill="none" stroke="#7DD3FC"/>'''
 
 
-def thumb_cafe():
+def thumb_docs():
     return f'''<rect width="84" height="84" rx="12" fill="#1A1030"/><rect width="84" height="84" rx="12" fill="url(#tg)"/>
-<circle cx="42" cy="46" r="34" fill="url(#tglow)"/>
-<g fill="none" stroke="#E9D5FF" stroke-width="2.4" stroke-linecap="round" class="steam">
-  <path d="M33 30 c-4 -5 4 -8 0 -13"/><path d="M42 28 c-4 -5 4 -8 0 -13"/><path d="M51 30 c-4 -5 4 -8 0 -13"/>
-</g>
-<path d="M22 36 h40 v12 a16 16 0 0 1 -16 16 h-8 a16 16 0 0 1 -16 -16z" fill="#7C3AED"/>
-<path d="M22 36 h40 v5 h-40z" fill="#A78BFA"/>
-<path d="M62 40 h4 a7 7 0 0 1 0 14 h-5" fill="none" stroke="#7C3AED" stroke-width="4"/>
-<ellipse cx="42" cy="70" rx="26" ry="4" fill="#C4B5FD" opacity=".35"/>'''
-
-
-def thumb_spend():
-    return f'''<rect width="84" height="84" rx="12" fill="#0B1A24"/><rect width="84" height="84" rx="12" fill="url(#tg)"/>
-<circle cx="42" cy="42" r="34" fill="url(#tglow)"/>
-<rect x="24" y="12" width="36" height="62" rx="7" fill="#0F172A" stroke="#5EEAD4" stroke-width="2"/>
-<rect x="36" y="16" width="12" height="2.5" rx="1.2" fill="#5EEAD4" opacity=".6"/>
-<g fill="#2DD4BF"><rect x="30" y="50" width="5" height="14" rx="1"/><rect x="38" y="42" width="5" height="22" rx="1"/><rect x="46" y="54" width="5" height="10" rx="1"/></g>
-<path d="M30 38 L38 32 L45 36 L54 26" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="62" cy="64" r="10" fill="#FBBF24"/><text x="62" y="68.5" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="800" fill="#78350F">฿</text>'''
+<circle cx="42" cy="44" r="34" fill="url(#tglow)"/>
+<path d="M14 30 a4 4 0 0 1 4 -4 h14 l5 5 h29 a4 4 0 0 1 4 4 v31 a4 4 0 0 1 -4 4 h-48 a4 4 0 0 1 -4 -4z" fill="#4C1D95"/>
+<rect x="26" y="14" width="30" height="40" rx="3" fill="#EDE9FE" transform="rotate(-8 41 34)"/>
+<rect x="32" y="18" width="30" height="40" rx="3" fill="#FFFFFF"/>
+<g fill="#A78BFA"><rect x="37" y="25" width="16" height="3" rx="1.5"/><rect x="37" y="32" width="20" height="2.5" rx="1.2"/><rect x="37" y="38" width="18" height="2.5" rx="1.2"/><rect x="37" y="44" width="12" height="2.5" rx="1.2"/></g>
+<rect class="scan" x="30" y="20" width="34" height="3" rx="1.5" fill="#F0ABFC"/>
+<path d="M14 42 h56 v24 a4 4 0 0 1 -4 4 h-48 a4 4 0 0 1 -4 -4z" fill="#7C3AED"/>
+<path d="M14 42 h56 v3 h-56z" fill="#A78BFA"/>'''
 
 
 PINNED = [
-    ("pin-smartasset.svg", "SmartAsset", "Go", thumb_globe, "#38BDF8",
-     ["BLE asset tracking with", "ESP32 gateways, a Go API", "and a live Angular UI."]),
-    ("pin-ppcafe.svg", "PPcafe", "TypeScript", thumb_cafe, VIOLET,
-     ["Café management system", "— orders, menu and", "back-office in one place."]),
-    ("pin-spendlog.svg", "SpendLog", "Dart", thumb_spend, "#2DD4BF",
-     ["Personal expense tracker", "mobile app built with", "Flutter."]),
+    ("pin-smartasset.svg", "SmartAsset", "Go · Angular", thumb_globe, "#38BDF8",
+     ["BLE asset tracking + asset-management system.", "ESP32 gateways → Go API → PostgreSQL", "→ live Angular dashboard."]),
+    ("pin-schooldms.svg", "School DMS", "Go · Angular", thumb_docs, VIOLET,
+     ["Multi-tenant document management SaaS for", "schools — OCR + AI field extraction and", "online requests with PromptPay."]),
 ]
 
 
 def pinned(name, lang, thumb, accent, desc):
-    w, h = 292, 172
+    w, h = 440, 172
     d = "".join(f'<text x="114" y="{72+i*18}" font-family="{SANS}" font-size="13" fill="{MUTED}">{esc(l)}</text>' for i, l in enumerate(desc))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <style>.ping{{animation:ping 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}}@keyframes ping{{0%{{transform:scale(1);opacity:1}}100%{{transform:scale(4);opacity:0}}}}
-.steam path{{animation:st 2.4s ease-in-out infinite}}.steam path:nth-child(2){{animation-delay:-.8s}}.steam path:nth-child(3){{animation-delay:-1.6s}}@keyframes st{{0%,100%{{opacity:.2;transform:translateY(2px)}}50%{{opacity:1;transform:translateY(-2px)}}}}</style>
+.scan{{animation:scan 2.6s ease-in-out infinite}}@keyframes scan{{0%,100%{{transform:translateY(0);opacity:.9}}50%{{transform:translateY(34px);opacity:.5}}}}</style>
 <defs>
   <linearGradient id="b" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="{CARD_A}"/><stop offset="1" stop-color="{CARD_B}"/></linearGradient>
   <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{accent}" stop-opacity=".25"/><stop offset="1" stop-color="#4C1D95" stop-opacity=".35"/></linearGradient>
@@ -116,7 +104,7 @@ def pinned(name, lang, thumb, accent, desc):
 <text x="{w-39}" y="36" text-anchor="middle" font-family="{SANS}" font-size="11" fill="{MUTED}">Public</text>
 {d}
 <line x1="16" y1="130" x2="{w-16}" y2="130" stroke="#FFFFFF" stroke-opacity=".06"/>
-<circle cx="22" cy="150" r="5.5" fill="{LANG[lang]}"/>
+<circle cx="22" cy="150" r="5.5" fill="{LANG[lang.split(' · ')[0]]}"/>
 <text x="34" y="154.5" font-family="{SANS}" font-size="13" fill="{MUTED}">{lang}</text>
 <text x="{w-16}" y="154.5" text-anchor="end" font-family="{SANS}" font-size="13" fill="{LILAC}">View →</text>
 </svg>'''
