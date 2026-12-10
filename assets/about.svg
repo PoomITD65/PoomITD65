@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="214" viewBox="0 0 900 214">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#18112F"/><stop offset="1" stop-color="#100B22"/></linearGradient>
+  <linearGradient id="cedge" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".9"/><stop offset=".5" stop-color="#3A2D70"/><stop offset="1" stop-color="#A855F7" stop-opacity=".6"/></linearGradient>
+  <linearGradient id="hline" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".55"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+  <radialGradient id="cglow" cx="0" cy="0" r="1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".22"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <clipPath id="cclip"><rect width="900" height="214" rx="18"/></clipPath>
+  
+</defs>
+<g clip-path="url(#cclip)">
+  <rect width="900" height="214" fill="url(#cbg)"/>
+  <rect width="630" height="214" fill="url(#cglow)"/>
+  <path d="M700 1 h14 l-34 46 h-14z" fill="#A855F7" fill-opacity="0.10"/><path d="M726 1 h14 l-34 46 h-14z" fill="#A855F7" fill-opacity="0.17"/><path d="M752 1 h14 l-34 46 h-14z" fill="#A855F7" fill-opacity="0.24"/><path d="M778 1 h14 l-34 46 h-14z" fill="#A855F7" fill-opacity="0.31"/><path d="M804 1 h14 l-34 46 h-14z" fill="#A855F7" fill-opacity="0.38"/><path d="M830 1 h14 l-34 46 h-14z" fill="#A855F7" fill-opacity="0.45"/>
+</g>
+<rect x="1" y="1" width="898" height="212" rx="17" fill="none" stroke="url(#cedge)" stroke-width="1.5"/>
+<g transform="translate(26,26) scale(1.083)" fill="none" stroke="#A855F7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/></g>
+<text x="66" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#EDE9FE">About Me</text>
+
+<rect x="26" y="70" width="848" height="1" fill="url(#hline)"/>
+<style>.r{opacity:0;animation:in .6s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}</style><g class="r" style="animation-delay:0.15s"><g transform="translate(34,86) scale(0.917)" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></g><text x="72" y="104" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#EDE9FE">Full-Stack Developer — Angular, Flutter, Go &amp; FastAPI</text></g><g class="r" style="animation-delay:0.33s"><g transform="translate(34,124) scale(0.917)" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4"/><path d="M8 9v4"/><path d="M15 12h.01"/><path d="M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></g><text x="72" y="142" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#EDE9FE">Passionate about technology, games and anime</text></g><g class="r" style="animation-delay:0.51s"><g transform="translate(34,162) scale(0.917)" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></g><text x="72" y="180" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#EDE9FE">Always learning — currently exploring Go &amp; cloud deployment</text></g>
+</svg>

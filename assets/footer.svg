@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+<style>.t{fill:#57507A}@media (prefers-color-scheme: dark){.t{fill:#A49CC6}}</style>
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity="0"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs>
+<rect y="8" width="900" height="1" fill="#A855F7" fill-opacity=".25"/>
+<text class="t" x="2" y="42" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="14">© 2026 Pumipath Muangthong</text>
+<rect x="600" y="37" width="80" height="2" rx="1" fill="url(#l)"/>
+<text x="898" y="42" text-anchor="end" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-style="italic" fill="#A855F7">Code · Create · Inspire</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="84" viewBox="0 0 900 84">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#18112F"/><stop offset="1" stop-color="#100B22"/></linearGradient>
+  <linearGradient id="cedge" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".9"/><stop offset=".5" stop-color="#3A2D70"/><stop offset="1" stop-color="#A855F7" stop-opacity=".6"/></linearGradient>
+  <linearGradient id="hline" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".55"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+  <radialGradient id="cglow" cx="0" cy="0" r="1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".22"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <clipPath id="cclip"><rect width="900" height="84" rx="18"/></clipPath>
+  
+</defs>
+<g clip-path="url(#cclip)">
+  <rect width="900" height="84" fill="url(#cbg)"/>
+  <rect width="630" height="84" fill="url(#cglow)"/>
+  
+</g>
+<rect x="1" y="1" width="898" height="82" rx="17" fill="none" stroke="url(#cedge)" stroke-width="1.5"/>
+<g transform="translate(26,26) scale(1.083)" fill="none" stroke="#A855F7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></g>
+<text x="66" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#EDE9FE">Connect with Me</text>
+
+<rect x="26" y="70" width="848" height="1" fill="url(#hline)"/>
+
+</svg>

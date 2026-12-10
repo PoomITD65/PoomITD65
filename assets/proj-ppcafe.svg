@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="168" viewBox="0 0 440 168">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#18112F"/><stop offset="1" stop-color="#100B22"/></linearGradient>
+  <radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".25"/><stop offset=".6" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="438" height="166" rx="16" fill="url(#b)" stroke="#3A2D70" stroke-width="1.5"/>
+<rect x="1" y="1" width="438" height="166" rx="16" fill="url(#g)"/>
+<g transform="translate(24,26) scale(0.833)" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></g>
+<text x="54" y="42" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#EDE9FE">PPcafe</text>
+<rect x="341" y="24" width="75" height="24" rx="12" fill="#A855F7" fill-opacity=".14" stroke="#A855F7" stroke-opacity=".5"/>
+<text x="378" y="40.5" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C4B5FD">Web app</text>
+<text x="24" y="88" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#A49CC6">Café management system — orders,</text><text x="24" y="109" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#A49CC6">menu and back-office.</text>
+<circle cx="30" cy="140" r="6" fill="#3178C6"/>
+<text x="44" y="145" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#A49CC6">TypeScript</text>
+<text x="416" y="145" text-anchor="end" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#C4B5FD">View →</text>
+</svg>
