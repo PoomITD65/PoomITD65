@@ -22,27 +22,36 @@ def fetch_data_uri(url):
 
 
 # ═════════════════════════════════════════════════════════════ tech stack
-STACK = [("angular", "Angular"), ("ts", "TypeScript"), ("tailwind", "Tailwind"), ("flutter", "Flutter"),
-         ("dart", "Dart"), ("go", "Go"), ("fastapi", "FastAPI"), ("py", "Python"), ("php", "PHP"),
-         ("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("mysql", "MySQL"), ("firebase", "Firebase"),
-         ("git", "Git"), ("figma", "Figma")]
+STACK = [
+    ("Frontend", "#F472B6", [("angular", "Angular"), ("ts", "TypeScript"), ("tailwind", "Tailwind")]),
+    ("Mobile",   "#2DD4BF", [("flutter", "Flutter"), ("dart", "Dart")]),
+    ("Backend",  "#38BDF8", [("go", "Go"), ("fastapi", "FastAPI"), ("py", "Python"), ("php", "PHP")]),
+    ("Database", "#FBBF24", [("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("mysql", "MySQL"), ("firebase", "Firebase")]),
+    ("Tools",    VIOLET,    [("git", "Git"), ("figma", "Figma")]),
+]
 
 
 def stack():
-    chips, x, y = [], 26, 92
-    for i, (sid, label) in enumerate(STACK):
-        w = 50 + len(label) * 8.6 + 16
-        if x + w > W - 26:
-            x, y = 26, y + 52
-        uri = fetch_data_uri(f"https://skillicons.dev/icons?i={sid}&theme=dark")
-        chips.append(f'''<g class="c" style="animation-delay:{i*.05:.2f}s" transform="translate({x:.0f},{y})">
+    rows, y, n, ROW = [], 90, 0, 56
+    for r, (group, color, items) in enumerate(STACK):
+        if r:
+            rows.append(f'<rect x="26" y="{y-8}" width="{W-52}" height="1" fill="#FFFFFF" fill-opacity=".05"/>')
+        rows.append(f'''<rect x="26" y="{y+9}" width="4" height="22" rx="2" fill="{color}"/>
+<text x="42" y="{y+25.5}" font-family="{MONO}" font-size="13" font-weight="600" letter-spacing="1.5" fill="{color}">{group.upper()}</text>''')
+        x = 170
+        for sid, label in items:
+            w = 50 + len(label) * 8.6 + 16
+            uri = fetch_data_uri(f"https://skillicons.dev/icons?i={sid}&theme=dark")
+            rows.append(f'''<g class="c" style="animation-delay:{n*.05:.2f}s" transform="translate({x:.0f},{y})">
   <rect width="{w:.0f}" height="40" rx="20" fill="#1C1540" stroke="{BORDER}"/>
   <image x="8" y="7" width="26" height="26" href="{uri}" xlink:href="{uri}"/>
   <text x="44" y="25.5" font-family="{SANS}" font-size="15" fill="{TXT}">{label}</text>
 </g>''')
-        x += w + 12
-    h = y + 40 + 28
-    body = '<style>.c{opacity:0;animation:pop .45s ease-out forwards}@keyframes pop{from{opacity:0}to{opacity:1}}</style>' + "".join(chips)
+            x += w + 12
+            n += 1
+        y += ROW
+    h = y - ROW + 40 + 26
+    body = '<style>.c{opacity:0;animation:pop .45s ease-out forwards}@keyframes pop{from{opacity:0}to{opacity:1}}</style>' + "".join(rows)
     return card(h, "Tech Stack", "layers", body)
 
 
@@ -160,7 +169,7 @@ def footer():
 if __name__ == "__main__":
     save("banner.svg", art.banner())
     save("about.svg", art.about())
-    save("stack.svg", stack())
+    save("tech-stack.svg", stack())
     for fn, *args in PINNED:
         save(fn, pinned(*args))
     save("pinned.svg", card(84, "Pinned Repositories", "bookmark", "", right_label="View all"))

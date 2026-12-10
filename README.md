@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PoomITD65"><img src="./assets/stack.svg" width="100%" alt="Tech stack: Angular, TypeScript, Tailwind, Flutter, Dart, Go, FastAPI, Python, PHP, PostgreSQL, MongoDB, MySQL, Firebase, Git, Figma" /></a>
+  <a href="https://github.com/PoomITD65"><img src="./assets/tech-stack.svg" width="100%" alt="Tech stack — Frontend: Angular, TypeScript, Tailwind. Mobile: Flutter, Dart. Backend: Go, FastAPI, Python, PHP. Database: PostgreSQL, MongoDB, MySQL, Firebase. Tools: Git, Figma" /></a>
 </p>
 
 <p align="center">
