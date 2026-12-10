@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Pumipath Muangthong — Design & Develop for a Better Tomorrow" />
+  <a href="https://github.com/PoomITD65"><img src="./assets/banner.svg" width="100%" alt="Pumipath Muangthong — Design & Develop for a Better Tomorrow" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About Me: Software Developer & Game Enthusiast. Passionate about Technology and Anime. Always learning, always improving." />
+  <a href="https://github.com/PoomITD65"><img src="./assets/about.svg" width="100%" alt="About Me: Software Developer & Game Enthusiast. Passionate about Technology and Anime. Always learning, always improving." /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack: Angular, TypeScript, Tailwind, Flutter, Dart, Go, FastAPI, Python, PHP, PostgreSQL, MongoDB, MySQL, Firebase, Git, Figma" />
+  <a href="https://github.com/PoomITD65"><img src="./assets/stack.svg" width="100%" alt="Tech stack: Angular, TypeScript, Tailwind, Flutter, Dart, Go, FastAPI, Python, PHP, PostgreSQL, MongoDB, MySQL, Firebase, Git, Figma" /></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PoomITD65/PoomITD65/output/stats.svg" width="100%" alt="GitHub stats" />
+  <a href="https://github.com/PoomITD65?tab=repositories"><img src="https://raw.githubusercontent.com/PoomITD65/PoomITD65/output/stats.svg" width="100%" alt="GitHub stats" /></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/contact.svg" width="100%" alt="Connect with Me" />
+  <a href="https://github.com/PoomITD65"><img src="./assets/contact.svg" width="100%" alt="Connect with Me" /></a>
 </p>
 
 <p align="center">
@@ -36,5 +36,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="" />
+  <a href="https://github.com/PoomITD65"><img src="./assets/footer.svg" width="100%" alt="" /></a>
 </p>
