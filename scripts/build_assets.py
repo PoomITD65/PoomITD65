@@ -59,25 +59,32 @@ def banner():
 
     # swordsman (original stylised silhouette), feet at origin, facing left
     sword_man = f'''
-<g transform="translate(1030,352)">
-  <path d="M-120 2 C-90 -24 -40 -30 10 -26 C60 -24 110 -14 150 8 L150 60 L-140 60Z" fill="#07041A"/>
-  <g class="hair">
-    <path d="M6 -226 C34 -236 62 -222 96 -232 C74 -214 44 -214 10 -214Z" fill="#07041A"/>
-    <path d="M6 -220 C30 -222 58 -206 84 -210 C64 -198 36 -202 8 -208Z" fill="#07041A"/>
+<g transform="translate(1020,356)">
+  <ellipse cx="-10" cy="-150" rx="150" ry="170" fill="url(#back)"/>
+  <path d="M-150 4 C-110 -20 -50 -26 10 -22 C70 -20 130 -10 190 10 L190 60 L-170 60Z" fill="#07041A"/>
+  <g class="scarf" fill="#0A0620">
+    <path d="M14 -206 C50 -214 80 -200 120 -214 C104 -196 74 -192 44 -194 C34 -195 22 -198 14 -200Z"/>
+    <path d="M14 -200 C46 -198 70 -182 106 -186 C88 -172 60 -176 36 -184 C28 -187 20 -192 14 -196Z"/>
   </g>
-  <circle cx="0" cy="-214" r="15" fill="#07041A"/>
-  <path d="M-4 -230 L6 -246 L12 -228Z" fill="#07041A"/>
-  <path class="cape" d="M10 -196 C40 -170 70 -120 96 -40 C76 -54 60 -40 44 -50 C36 -100 22 -150 10 -196Z" fill="#0C0724"/>
-  <path d="M-14 -200 L16 -200 L30 -160 L24 -108 L46 -26 C40 -10 30 -2 18 -2 L8 -40 L-4 -2 C-18 -2 -34 -6 -44 -22 L-20 -108 L-28 -160Z" fill="#07041A"/>
-  <path d="M-30 -2 L-6 -2 L-8 6 L-36 6Z M6 -2 L28 -2 L30 6 L4 6Z" fill="#07041A"/>
-  <path d="M-4 -112 L58 -150" stroke="#07041A" stroke-width="6" stroke-linecap="round"/>
-  <path d="M-18 -186 C-34 -160 -40 -140 -40 -118" stroke="#07041A" stroke-width="11" stroke-linecap="round" fill="none"/>
-  <path d="M-40 -118 L-24 -130" stroke="#1A1238" stroke-width="6" stroke-linecap="round"/>
-  <path d="M-40 -118 L-210 -20" stroke="url(#blade)" stroke-width="4" stroke-linecap="round" filter="url(#bglow)" class="blade"/>
-  <path d="M-40 -118 L-210 -20" stroke="#F5EEFF" stroke-width="1.2" stroke-linecap="round" opacity=".9"/>
-  <path d="M-46 -122 L-34 -112" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round"/>
-  <path d="M-30 -200 C-6 -212 18 -206 26 -196" stroke="#8B5CF6" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
-  <path d="M-15 -228 C-6 -232 6 -230 12 -222" stroke="#C4B5FD" stroke-opacity=".5" stroke-width="1.5" fill="none"/>
+  <g fill="#07041A" filter="url(#rim)">
+    <path d="M30 -136 L104 -176 L107 -171 L34 -130Z"/>
+    <rect x="24" y="-142" width="5" height="16" rx="1" transform="rotate(-28 26 -134)"/>
+    <path d="M-16 -128 L46 -128 L76 -4 L80 2 L30 2 L10 -66 L-2 -66 L-20 2 L-74 2 L-70 -4Z"/>
+    <path d="M-36 -206 C-20 -212 18 -212 34 -206 L48 -168 L44 -124 L-42 -124 L-46 -168Z"/>
+    <path d="M-30 -200 C-52 -186 -70 -160 -78 -126 C-66 -118 -52 -118 -42 -126 L-30 -170Z"/>
+    <path d="M30 -200 C46 -190 54 -170 56 -146 C50 -136 40 -134 32 -138 L28 -172Z"/>
+    <circle cx="0" cy="-220" r="13"/>
+    <path d="M-66 -226 Q-24 -236 0 -262 Q24 -236 66 -226 Q30 -232 0 -232 Q-30 -232 -66 -226Z"/>
+    <path d="M-12 -232 L-14 -222 L14 -222 L12 -232Z"/>
+  </g>
+  <rect x="-44" y="-128" width="90" height="7" fill="#1E1446"/>
+  <g stroke="#2A1D5A" stroke-width="1.2" fill="none">
+    <path d="M6 -120 L4 -70"/><path d="M28 -120 L50 -10"/><path d="M-10 -120 L-40 -8"/>
+  </g>
+  <path d="M-62 -122 L-42 -150" stroke="#07041A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-66 -118 L-56 -128" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round"/>
+  <path class="blade" d="M-64 -120 Q-150 -66 -250 -34" stroke="url(#blade)" stroke-width="5" fill="none" stroke-linecap="round" filter="url(#bglow)"/>
+  <path d="M-64 -120 Q-150 -66 -250 -34" stroke="#F8F2FF" stroke-width="1.4" fill="none" stroke-linecap="round"/>
 </g>'''
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
@@ -90,8 +97,7 @@ def banner():
   @keyframes pulse{{0%,100%{{opacity:.55}}50%{{opacity:.85}}}}
   .cl{{animation:drift 40s linear infinite}} .cl2{{animation:drift 60s linear infinite reverse}}
   @keyframes drift{{0%{{transform:translateX(-80px)}}50%{{transform:translateX(80px)}}100%{{transform:translateX(-80px)}}}}
-  .hair{{transform-origin:6px -220px;animation:sway 3s ease-in-out infinite}}
-  .cape{{transform-origin:10px -196px;animation:sway 4s ease-in-out infinite}}
+  .scarf{{transform-origin:14px -200px;animation:sway 3.2s ease-in-out infinite}}
   @keyframes sway{{0%,100%{{transform:rotate(0)}}50%{{transform:rotate(-4deg)}}}}
   .blade{{animation:gl 2.6s ease-in-out infinite}}
   @keyframes gl{{0%,100%{{opacity:.75}}50%{{opacity:1}}}}
@@ -111,6 +117,8 @@ def banner():
   <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDD0FF"/></linearGradient>
   <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="{VIOLET}" stop-opacity="0"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="#E879F9" stop-opacity="0"/></linearGradient>
   <filter id="bglow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="rim" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="-2.5" dy="-1.5" stdDeviation="1.2" flood-color="#B98CFF" flood-opacity=".95"/></filter>
+  <radialGradient id="back"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
   <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
 <g clip-path="url(#clip)">
