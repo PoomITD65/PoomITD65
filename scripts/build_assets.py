@@ -78,19 +78,34 @@ def thumb_docs():
 <path d="M14 42 h56 v3 h-56z" fill="#A78BFA"/>'''
 
 
+def thumb_pm():
+    rnd = random.Random(5)
+    dots = "".join(
+        f'<circle class="pm" style="animation-delay:-{rnd.uniform(0, 4):.1f}s" cx="{rnd.uniform(12, 72):.0f}" cy="{rnd.uniform(10, 46):.0f}" r="{rnd.choice([1.2, 1.6, 2.2, 3])}" fill="{rnd.choice(["#F0ABFC", "#C4B5FD", "#E9D5FF"])}"/>'
+        for _ in range(16))
+    return f'''<rect width="84" height="84" rx="12" fill="#1A0F2E"/><rect width="84" height="84" rx="12" fill="url(#tg)"/>
+<circle cx="42" cy="34" r="30" fill="url(#tglow)"/>
+{dots}
+<rect x="14" y="52" width="56" height="22" rx="5" fill="#0F172A" stroke="#F472B6" stroke-opacity=".7"/>
+<path d="M18 66 L26 66 L30 58 L36 70 L42 60 L48 64 L54 56 L66 56" fill="none" stroke="#F472B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'''
+
+
 PINNED = [
-    ("pin-smartasset-wide.svg", "SmartAsset", "Go · Angular", thumb_globe, "#38BDF8",
-     ["BLE asset tracking + asset-management system.", "ESP32 gateways → Go API → PostgreSQL", "→ live Angular dashboard."]),
-    ("pin-schooldms.svg", "School DMS", "Go · Angular", thumb_docs, VIOLET,
-     ["Multi-tenant document management SaaS for", "schools — OCR + AI field extraction and", "online requests with PromptPay."]),
+    ("pin-1-smartasset.svg", "SmartAsset", "Go · Angular", thumb_globe, "#38BDF8",
+     ["BLE asset tracking with", "ESP32 gateways, a Go API", "and a live Angular UI."]),
+    ("pin-2-schooldms.svg", "School DMS", "Go · Angular", thumb_docs, VIOLET,
+     ["Multi-tenant document", "management SaaS for", "schools, with OCR + AI."]),
+    ("pin-3-pm01.svg", "PM0.1 ML", "Python · FastAPI", thumb_pm, "#F472B6",
+     ["Senior project: predicts", "PM0.1 from low-cost", "sensors — R² 95.6%."]),
 ]
 
 
 def pinned(name, lang, thumb, accent, desc):
-    w, h = 440, 172
+    w, h = 292, 172
     d = "".join(f'<text x="114" y="{72+i*18}" font-family="{SANS}" font-size="13" fill="{MUTED}">{esc(l)}</text>' for i, l in enumerate(desc))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <style>.ping{{animation:ping 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}}@keyframes ping{{0%{{transform:scale(1);opacity:1}}100%{{transform:scale(4);opacity:0}}}}
+.pm{{animation:drift 4s ease-in-out infinite}}@keyframes drift{{0%,100%{{transform:translate(0,0)}}50%{{transform:translate(3px,-4px)}}}}
 .scan{{animation:scan 2.6s ease-in-out infinite}}@keyframes scan{{0%,100%{{transform:translateY(0);opacity:.9}}50%{{transform:translateY(34px);opacity:.5}}}}</style>
 <defs>
   <linearGradient id="b" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="{CARD_A}"/><stop offset="1" stop-color="{CARD_B}"/></linearGradient>

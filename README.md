@@ -19,8 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PoomITD65/smartasset-iot-architecture"><img src="./assets/pin-smartasset-wide.svg" width="49%" alt="SmartAsset" /></a>
-  <a href="https://github.com/PoomITD65/school-dms-system-overview"><img src="./assets/pin-schooldms.svg" width="49%" alt="School DMS" /></a>
+  <a href="https://github.com/PoomITD65/smartasset-iot-architecture"><img src="./assets/pin-1-smartasset.svg" width="32.5%" alt="SmartAsset" /></a>
+  <a href="https://github.com/PoomITD65/school-dms-system-overview"><img src="./assets/pin-2-schooldms.svg" width="32.5%" alt="School DMS" /></a>
+  <a href="https://github.com/PoomITD65/pm01-ultrafine-particle-ml"><img src="./assets/pin-3-pm01.svg" width="32.5%" alt="PM0.1 ML — ultrafine particle prediction" /></a>
 </p>
 
 <p align="center">
