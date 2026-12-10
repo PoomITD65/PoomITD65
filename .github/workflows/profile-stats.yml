@@ -1,0 +1,32 @@
+name: Profile Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # ทุกวันเที่ยงคืน (UTC)
+  workflow_dispatch:      # กดรันเองได้จากแท็บ Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write         # ต้องมีถึงจะ push ไป branch output ได้
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate stats card
+        working-directory: scripts
+        run: python stats.py "${{ github.repository_owner }}" ../dist/stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
