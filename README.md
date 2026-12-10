@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About Me: Full-Stack Developer — Angular, Flutter, Go & FastAPI. Passionate about technology, games and anime. Always learning." />
+  <img src="./assets/about.svg" width="100%" alt="About Me: Software Developer & Game Enthusiast. Passionate about Technology and Anime. Always learning, always improving." />
 </p>
 
 <p align="center">
@@ -15,14 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PoomITD65/smartasset-iot-architecture"><img src="./assets/featured.svg" width="100%" alt="Featured project: SmartAsset — BLE asset tracking" /></a>
+  <a href="https://github.com/PoomITD65?tab=repositories"><img src="./assets/pinned.svg" width="100%" alt="Pinned Repositories — view all" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PoomITD65/PPcafe"><img src="./assets/proj-ppcafe.svg" width="49%" alt="PPcafe" /></a>
-  <a href="https://github.com/PoomITD65/SpendLog-System-mobile-application-Dart-"><img src="./assets/proj-spendlog.svg" width="49%" alt="SpendLog" /></a>
-  <a href="https://github.com/PoomITD65/ML-driven_system_for_ultrafine-particles_based-on_meteorological_conditions"><img src="./assets/proj-ml.svg" width="49%" alt="Ultrafine Particles ML" /></a>
-  <a href="https://github.com/PoomITD65/BOT_Discord"><img src="./assets/proj-discord.svg" width="49%" alt="BOT_Discord" /></a>
+  <a href="https://github.com/PoomITD65/smartasset-iot-architecture"><img src="./assets/pin-smartasset.svg" width="32.5%" alt="SmartAsset" /></a>
+  <a href="https://github.com/PoomITD65/PPcafe"><img src="./assets/pin-ppcafe.svg" width="32.5%" alt="PPcafe" /></a>
+  <a href="https://github.com/PoomITD65/SpendLog-System-mobile-application-Dart-"><img src="./assets/pin-spendlog.svg" width="32.5%" alt="SpendLog" /></a>
 </p>
 
 <p align="center">
