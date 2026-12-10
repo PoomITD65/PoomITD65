@@ -68,7 +68,7 @@ def banner():
     txt = Image.alpha_composite(txt, glow)
     txt = Image.alpha_composite(txt, sw_layer)
     txt = txt.rotate(6, resample=Image.BICUBIC, expand=True)
-    img.alpha_composite(txt, (30, 110))
+    img.alpha_composite(txt, (30, -20))
 
     uri = _jpeg_uri(img, 86)
     rnd = random.Random(11)
