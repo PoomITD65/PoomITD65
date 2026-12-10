@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PoomITD65/smartasset-iot-architecture"><img src="./assets/pin-smartasset.svg" width="49%" alt="SmartAsset" /></a>
+  <a href="https://github.com/PoomITD65/smartasset-iot-architecture"><img src="./assets/pin-smartasset-wide.svg" width="49%" alt="SmartAsset" /></a>
   <a href="https://github.com/PoomITD65/school-dms-system-overview"><img src="./assets/pin-schooldms.svg" width="49%" alt="School DMS" /></a>
 </p>
 

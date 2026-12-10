@@ -79,7 +79,7 @@ def thumb_docs():
 
 
 PINNED = [
-    ("pin-smartasset.svg", "SmartAsset", "Go · Angular", thumb_globe, "#38BDF8",
+    ("pin-smartasset-wide.svg", "SmartAsset", "Go · Angular", thumb_globe, "#38BDF8",
      ["BLE asset tracking + asset-management system.", "ESP32 gateways → Go API → PostgreSQL", "→ live Angular dashboard."]),
     ("pin-schooldms.svg", "School DMS", "Go · Angular", thumb_docs, VIOLET,
      ["Multi-tenant document management SaaS for", "schools — OCR + AI field extraction and", "online requests with PromptPay."]),
